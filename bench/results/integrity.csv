@@ -1,0 +1,7 @@
+variant,label,mode,op,threads,size,ops,secs,ops_per_sec,mb_per_sec,p50_us,p95_us,p99_us,max_us,errors,verify_fail
+ss,integrity,nfs,mix,32,65536,74501,10.00,7450,597.1,1273,16860,36269,249252,0,0
+ss,integrity,nfs,mix,32,65536,65972,10.00,6597,520.4,1277,20274,38775,145356,0,0
+ss,integrity,nfs,mix,32,65536,42624,10.00,4262,276.6,1322,28537,62738,172610,0,0
+ss_inplace,integrity,nfs,mix,32,65536,50745,10.00,5074,328.5,1289,23591,38084,145859,0,3983
+ss_inplace,integrity,nfs,mix,32,65536,28065,10.00,2806,185.5,2327,44577,133848,525682,0,2656
+ss_inplace,integrity,nfs,mix,32,65536,51400,10.00,5140,322.9,1329,24222,36028,130998,0,3843

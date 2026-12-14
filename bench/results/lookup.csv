@@ -1,0 +1,13 @@
+cache,hit_info,label,mode,op,threads,size,ops,secs,ops_per_sec,mb_per_sec,p50_us,p95_us,p99_us,max_us,errors,verify_fail
+0,hits=0 misses=172271 hit_rate=0.0% trie_nodes=20016 storage_servers=2,lookup,nfs,lookup,1,4096,138099,4.00,34524,0.0,27,37,68,1183,0,0
+0,hits=0 misses=473489 hit_rate=0.0% trie_nodes=20016 storage_servers=2,lookup,nfs,lookup,4,4096,381516,4.00,95376,0.0,34,87,125,725,0,0
+0,hits=0 misses=3912037 hit_rate=0.0% trie_nodes=20016 storage_servers=2,lookup,nfs,lookup,16,4096,2987466,4.00,746855,0.0,10,71,127,6318,0,0
+0,hits=0 misses=4892770 hit_rate=0.0% trie_nodes=20016 storage_servers=2,lookup,nfs,lookup,64,4096,3889710,4.00,972413,0.0,46,183,342,20213,0,0
+5,hits=14812 misses=156239 hit_rate=8.7% trie_nodes=20016 storage_servers=2,lookup,nfs,lookup,1,4096,137611,4.00,34402,0.0,27,40,73,733,0,0
+5,hits=39082 misses=418471 hit_rate=8.5% trie_nodes=20016 storage_servers=2,lookup,nfs,lookup,4,4096,365947,4.00,91483,0.0,34,94,133,561,0,0
+5,hits=159150 misses=1699460 hit_rate=8.6% trie_nodes=20016 storage_servers=2,lookup,nfs,lookup,16,4096,1321219,4.00,330300,0.0,38,130,259,2550,0,0
+5,hits=341112 misses=3632217 hit_rate=8.6% trie_nodes=20016 storage_servers=2,lookup,nfs,lookup,64,4096,3147252,4.00,786798,0.0,57,233,448,13108,0,0
+64,hits=59604 misses=98402 hit_rate=37.7% trie_nodes=20016 storage_servers=2,lookup,nfs,lookup,1,4096,124360,4.00,31089,0.0,28,44,91,2063,0,0
+64,hits=157514 misses=259989 hit_rate=37.7% trie_nodes=20016 storage_servers=2,lookup,nfs,lookup,4,4096,327431,4.00,81856,0.0,36,111,157,880,0,0
+64,hits=402594 misses=663551 hit_rate=37.8% trie_nodes=20016 storage_servers=2,lookup,nfs,lookup,16,4096,837446,4.00,209359,0.0,56,206,338,3830,0,0
+64,hits=411532 misses=677606 hit_rate=37.8% trie_nodes=20016 storage_servers=2,lookup,nfs,lookup,64,4096,862498,4.00,215619,0.0,101,1060,1685,10067,0,0

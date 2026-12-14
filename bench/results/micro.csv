@@ -1,0 +1,10 @@
+lookup,paths,trie_ns,linear_ns,speedup,trie_nodes,trie_mb
+lookup,1000,92,953,10,16216,11.9
+lookup,10000,196,8771,45,93064,68.2
+lookup,100000,402,90056,224,827464,606.1
+lru,capacity,hit_rate_pct,ns_per_lookup
+lru,0,0.0,108
+lru,5,7.1,150
+lru,16,16.9,221
+lru,64,32.5,401
+lru,256,48.9,1019
